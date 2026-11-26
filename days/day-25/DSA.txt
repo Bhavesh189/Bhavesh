@@ -1,0 +1,14 @@
+🧩 PROBLEM
+Majority Element II (LC 229) — Medium. Day 46 DSA problem (Striver Pattern 1 — Linear Scan), delivered ~10:43 AM IST at my request on Nov 26, 2026 — ahead of the 5:00 PM block. The Pattern 1 lens was already taught Nov 25 (Boyer-Moore extended: two candidates + two counts; first pass picks candidates, second pass verifies). Diagnostic before solving: at most 2 elements can appear more than n/3 times (3 × n/3 = n). Tiny hand example walked before coding: [1,1,1,2,2,3] → candidates {1,2}; verify: 1 appears 3 times > 2 ✓, 2 appears 2 times ✗; answer [1] — the verification pass is mandatory (LC 169 needed none because a majority was guaranteed). Statement/examples verified: ex1 [3,2,3] → [3]; ex2 [1] → [1]; ex3 [1,2] → [1,2]; constraints 1 ≤ n ≤ 5×10⁴, -10⁹ ≤ nums[i] ≤ 10⁹; follow-up O(n) time, O(1) space. Rule: 30 min struggle alone, hints are diagnostic QUESTIONS only, solution never unprompted.
+
+🏷️ PATTERN
+Linear Scan — Striver Pattern 1 (Arrays). Boyer-Moore voting extended to two candidates: first pass picks candidates, second pass verifies each against the > n/3 threshold.
+
+🧠 MY APPROACH
+Two candidates c1/c2 + counts v1/v2; first pass picks the candidates, second pass verifies with threshold h = n/3 (strict >). The 11:03 exchange ("2 hi q aa skte hai maximum?") was the identify diagnostic itself, not a solution hint. One minor note (not a bug, told as a one-liner): `ceil(n / 3)` is a no-op — n/3 is already integer division, so h = floor(n/3) and the `v > h` check is exactly "> ⌊n/3⌋".
+
+⏱️ RESULT
+SOLVED — LeetCode Accepted 102/102, 0 ms (beats 100.00%), 23.66 MB (beats 83.73%), submitted 11:32 IST. SELF-SOLVED, zero in-solve hints, ~49 min (delivered 10:43 → submitted 11:32 — over the 30-min target; Medium + two-candidate extension, noted without nagging). Verified by local run (~/workspace/interview-training/verify/lc229_bhavesh.cpp): 12/12 PASS — all 3 LC examples + two-answer cases, empty-answer cases ([1,2,3], [1,1,2,2,3,3]), INT_MIN edge, all-same, negatives. Honest note from the coach: the first harness run showed 11/12 — the 12th "fail" was the coach's own wrong expectation ([-1,-1,-1,2,2]: n=5, need >1, so 2 (x2) also qualifies; my {-1,2} was right); corrected to {-1,2}, my code untouched. English walkthrough pending.
+
+📚 SYLLABUS
+0 topics marked done today (conservative rule). No explicit [syllabus: ...] markers in today's log entry, and no DSA topic matches conservatively: there is no Majority Element / Boyer-Moore / Linear Scan topic in the syllabus — DSA topic 1 (Arrays & strings) is already Done and covers Kadane, rotation, product-except-self, in-place ops and string parsing, not majority voting. Pattern 1 progress (LC 169 + LC 53 reported solved Nov 25, LC 229 verified today) is recorded here, not forced onto the syllabus.
