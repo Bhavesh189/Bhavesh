@@ -1,0 +1,17 @@
+🧩 PROBLEM
+Sort Colors (LC 75) — Medium. Day 47 DSA problem (Striver Pattern 2 — Two Pointers, Q1), delivered ~10:57 AM IST at his request on Nov 27, 2026 — ahead of the 5:00 PM block. Pattern 2 opens after Pattern 1 (Linear Scan) closed this morning: LC 152 Maximum Product Subarray was withdrawn ~10:55 IST on his word ("already kr rkha hai") — already solved by him outside the program, logged as ALREADY-DONE per the duplicate-guard rule, never re-assign. Pattern 1 closed: LC 169 + LC 53 (reported solved Nov 25) + LC 229 (verified self-solved Nov 26, Accepted 102/102, 0 ms) + LC 152 (already-done, his word Nov 27). Rule: 30 min struggle alone, hints are diagnostic QUESTIONS only, solution never unprompted.
+
+🏷️ PATTERN
+Two Pointers — Striver Pattern 2 (Arrays). Single scan with two boundary pointers: 0s swapped to the start pointer, 2s swapped to the end pointer, 1s skipped in place.
+
+🧠 MY APPROACH
+Code fully his: s/e pointers + single scan, 2s swapped to e, 0s swapped to s, 1s skipped. No hints used.
+
+⏱️ RESULT
+SOLVED — code pasted 11:18 IST (~21 min, delivered 10:57 → code 11:18, inside the 30–45 min Medium target). SELF-SOLVED, zero hints. Verified by local run (~/workspace/interview-training/verify/lc75_bhavesh.cpp): 5020/5020 PASS — both LC examples + 20 hand edge cases (singletons, all-same, sorted, reverse, halves, alternating) + 5000 random arrays vs std::sort. Pattern 2 Q1 done; Q2 = LC 15 3Sum next.
+
+📌 NEXT PROBLEM
+LC 15 3Sum (Core, Medium) — delivered ~11:20 IST with an identify prompt first (why is this a Two Pointers question?), then solve. DEFERRED to Sat Nov 28 at his call ("kal karunga") — accepted, no push. Pattern 2 Q2 pending tomorrow.
+
+📚 SYLLABUS
+0 topics marked done today (conservative rule). No explicit [syllabus: ...] markers in today's log entry. DSA topic 2 (Two pointers — timed diagnostic) is a timed diagnostic, not a single-problem topic — one Pattern 2 problem (LC 75, Q1 of several) does not complete it, and LC 15 (Q2) is deferred to tomorrow, so it stays "Not started". Pattern 1 progress is recorded here, not forced onto the syllabus.

@@ -320,5 +320,19 @@
       "speed": null
     },
     "title": "Day 46 \u2014 Majority Element II (LC 229) + Striver Pattern 1 continues"
+  },
+  {
+    "date": "2026-11-27",
+    "dsa_pattern": "Two Pointers",
+    "dsa_problem": "Sort Colors (LC 75)",
+    "highlight": "Day 47 (DSA only): Striver Pattern 1 (Linear Scan) CLOSED \u2014 LC 169 + LC 53 reported solved Nov 25, LC 229 verified self-solved Nov 26 (102/102, 0 ms), LC 152 withdrawn as already-done on his word Nov 27. Pattern 2 (Two Pointers) starts: Sort Colors (LC 75) SELF-SOLVED zero hints, ~21 min \u2014 single scan, s/e pointers, 2s to the end, 0s to the start, 1s skipped \u2014 verified 5020/5020 locally (both LC examples + 20 hand edge cases + 5000 random arrays vs std::sort). LC 15 3Sum delivered 11:20 IST, deferred to Sat Nov 28 at his call. English walkthrough pending. 0 syllabus topics marked done (DSA topic 2 is a timed diagnostic, not completed by one problem).",
+    "id": "day-26",
+    "scores": {
+      "concepts": null,
+      "english": null,
+      "logic": null,
+      "speed": null
+    },
+    "title": "Day 47 \u2014 Sort Colors (LC 75) + Striver Pattern 1 closes, Pattern 2 starts"
   }
 ]

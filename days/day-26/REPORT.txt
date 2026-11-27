@@ -1,0 +1,12 @@
+📊 SCORECARD (1–5 vs yesterday)
+Logic: not reported | Speed: not reported | Concepts: not reported | English: pending
+Day 47 complete in the log — DSA only: LC 152 withdrawn as already-done (his word), Pattern 1 closed, Sort Colors (LC 75) self-solved 11:18 IST, verified 5020/5020 by local run, zero hints, ~21 min. LC 15 3Sum delivered 11:20 IST and deferred to Sat Nov 28 at his call. No scores were reported in the log for today, so none are claimed here. No formal 9:45 PM report section exists in the log for Day 47; the entry's completed DSA result is what is published.
+
+📌 HIGHLIGHT
+Striver Pattern 1 (Linear Scan) CLOSED: LC 169 + LC 53 (reported solved Nov 25) + LC 229 (verified self-solved Nov 26, 102/102, 0 ms) + LC 152 (already-done, his word Nov 27 — withdrawn, never re-assigned). Pattern 2 (Two Pointers) starts strong: Sort Colors (LC 75) — single scan, s/e pointers, 2s to the end, 0s to the start, 1s skipped — self-solved zero hints, ~21 min, verified 5020/5020 locally (both LC examples + 20 hand edge cases + 5000 random arrays vs std::sort). LC 15 3Sum deferred to tomorrow at his call. Syllabus: 0 topics marked done today — no explicit markers in the log and no conservative topic match (DSA topic 2 is a timed diagnostic, not completed by one problem).
+
+📈 TREND
+Pattern-wise training is holding: Pattern 1 closed cleanly with three verified/reported solves plus an honestly disclosed already-done, and Pattern 2 opened with a zero-hint self-solve inside the time target. The duplicate guard worked as designed — LC 152 was withdrawn the moment he said he had already done it.
+
+🎯 TOMORROW'S FOCUS (training Day 48 — Nov 28)
+Per the log: Pattern 2 Q2 — LC 15 3Sum. Still owed: Sort Colors English walkthrough, Backend 2 async re-quiz, DBMS #2 minimality + composite PK lock-in, OS #4, intro practice-back.
