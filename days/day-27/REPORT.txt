@@ -1,0 +1,12 @@
+📊 SCORECARD (1–5 vs yesterday)
+Logic: not reported | Speed: not reported | Concepts: not reported | English: pending
+Day 48 complete in the log — DSA: 3Sum (LC 15) self-solved 14:21 IST, Accepted 316/316, 42 ms, verified 9/9 by local run, zero hints. CodeVita Round 1 (Zone 1) ran 11:00–14:00 IST today — his own attempt, coaching only; outcome unconfirmed in the log at publish time, so none is claimed here. LC 31 Next Permutation delivered 14:22 IST and deferred to Sun Nov 29 at his call. XSS encoding rule taught at his question (14:27 IST). No scores were reported in the log for today, so none are claimed here. No formal 9:45 PM report section exists in the log for Day 48; the entry's completed DSA result is what is published (same as Days 46–47).
+
+📌 HIGHLIGHT
+Striver Pattern 2 (Two Pointers) Q2 done: 3Sum (LC 15) — sort + fix-one + two-pointer with duplicate-skip at all three positions — SELF-SOLVED zero hints, Accepted 316/316, 42 ms (Beats 90.40%), verified 9/9 locally (all 3 LC examples + two-answer, no-triplet, duplicate-zeros, many-duplicates, single, empty). Same day he also sat TCS CodeVita Round 1 (Zone 1, 11:00–14:00 IST); outcome unconfirmed in the log. XSS learning: encoding only saves you when <, >, " and ' are ALL encoded in an HTML body or double-quoted attribute — href/src, unquoted attributes and <script> contexts stay exploitable. Syllabus: 0 topics marked done today — no explicit markers in the log and no conservative topic match (DSA topic 2 is a timed diagnostic, not completed by Q2; Security topic 5 needs all 3 XSS types + a sinks exercise).
+
+📈 TREND
+Pattern-wise training is holding through a contest day: Pattern 2 opened with a zero-hint self-solve (LC 75, ~21 min) and continued with another zero-hint self-solve (LC 15, 316/316) on the same day as CodeVita Round 1. The deferral discipline held too — LC 31 moved to tomorrow at his call, no push.
+
+🎯 TOMORROW'S FOCUS (training Day 49 — Nov 29)
+Per the log: Pattern 2 Q3 — LC 31 Next Permutation (deferred today at his call). Also Sun Nov 29, 08:00 IST: LeetCode Weekly Contest (he decided Nov 27 he will participate). Still owed: 3Sum + Sort Colors English walkthroughs, Backend 2 async re-quiz, DBMS #2 minimality + composite PK lock-in, OS #4, intro practice-back.

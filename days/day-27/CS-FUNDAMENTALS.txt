@@ -1,0 +1,17 @@
+🎯 WHY THIS MATTERS
+No CS fundamentals lesson block is recorded in the training log for today (Nov 28, 2026). One security learning item IS recorded — a bug-bounty question he asked at 14:27 IST about XSS and HTML-entity encoding — covered below as taught, not as a completed syllabus topic.
+
+📖 CORE CONCEPT
+XSS learning (his question, 14:27 IST): does proper HTML-entity encoding mean "skip it, 100% no XSS there, move to other params"? Taught the refined rule: skip ONLY if (a) the input lands in HTML body or a double-quoted attribute AND (b) <, >, " and ' are ALL encoded. Newsroom search was safe because all four chars were encoded in a double-quoted value="..." attribute.
+
+🔬 BEYOND YOUTUBE
+Exceptions where encoding does NOT save it: (1) incomplete encoding (e.g. " not encoded → inject onfocus=... without any < >); (2) href/src context (javascript:alert(1) has no < > " to encode); (3) unquoted attribute (a space breaks out, no " needed); (4) inside <script> (JS string breakout — HTML encoding is irrelevant there).
+
+💼 INTERVIEW LENS
+Encoding is a context question, not a blanket fix: the same encoded value can be safe in a double-quoted attribute and exploitable in an href or a script block. Always ask "where does this value land?" before trusting the encoding.
+
+❓ QUIZ
+No quiz recorded today.
+
+🙋 DOUBTS / QUEUED
+Syllabus note: this was one aspect of XSS (encoding contexts), not the full Security topic 5 (XSS: stored, reflected, DOM + CSP — "Done when: can explain all 3 XSS types and mitigate each" + find 2 XSS sinks in sample code). Security topic 5 stays "Not started" — not marked Done on a partial lesson. Still owed from earlier days (per the log): DBMS #2 minimality + composite PK lock-in (Day 15 quiz 2.5/4 — nearly done, to lock in a later quick re-check); OS #4 Process lifecycle and states (Not started). CS fundamentals track moved to Computer Networks IN-DEPTH from Oct 27 (his redirect) — no Networks lesson is recorded for today.

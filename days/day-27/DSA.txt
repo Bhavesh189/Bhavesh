@@ -1,0 +1,17 @@
+🧩 PROBLEM
+3Sum (LC 15) — Medium. Day 48 DSA problem (Striver Pattern 2 — Two Pointers, Q2), given 10:39 AM IST on Nov 28, 2026 and solved after CodeVita. Pattern 2 Q1 was Sort Colors (LC 75, self-solved Nov 27). Rule: 30 min struggle alone, hints are diagnostic QUESTIONS only, solution never unprompted.
+
+🏷️ PATTERN
+Two Pointers — Striver Pattern 2 (Arrays). Sort first, fix one element, then run two pointers from both ends toward the target sum; skip duplicates at all three positions so no triplet repeats.
+
+🧠 MY APPROACH
+Code fully his: sort + i loop (skip dup nums[i]==nums[i-1]), c = -nums[i], j=i+1, k=n-1 two-pointer, push {a,b,-c} on a+b==c with duplicate-skip (while nums[j]==nums[j+1] j++; while nums[k]==nums[k-1] k--; then j++,k--). No hints used — no hint exchange between delivery and solve.
+
+⏱️ RESULT
+SOLVED — screenshot 14:21 IST: LeetCode Accepted 316/316, 42 ms (Beats 90.40%), 29.24 MB (Beats 25.34%). SELF-SOLVED, zero hints. Verified by local run (~/workspace/interview-training/verify/lc15_bhavesh.cpp): 9/9 PASS — all 3 LC examples + two-answer, no-triplet, duplicate-zeros, many-duplicates, single, empty. Pattern 2 Q2 done; Q3 = LC 31 Next Permutation next.
+
+📌 NEXT PROBLEM
+LC 31 Next Permutation (Pattern 2 Q3) — delivered 14:22 IST (statement + examples + constraints; identify prompt: why is this a Two Pointers question?). DEFERRED to Sun Nov 29 at his call ("kal karunga") — accepted, no push. The 17:00 DSA slot today was therefore free; LC 31 is tomorrow's problem.
+
+📚 SYLLABUS
+0 topics marked done today (conservative rule). No explicit [syllabus: ...] markers in today's log entry. DSA topic 2 (Two pointers — timed diagnostic) requires all 4 mediums solved inside 90 min + pointer-move proofs + English walkthrough — Pattern 2 is only at Q2 of several, so it stays "Not started".
