@@ -1,0 +1,12 @@
+📊 SCORECARD (1–5 vs yesterday)
+Logic: not reported | Speed: not reported | Concepts: not reported | English: pending
+Day 51 complete in the log — DSA: LC 31 Next Permutation (Pattern 2 Q3) Accepted 268/268, 0 ms (Beats 100.00%) at 11:08 IST, solution-seen at submission ("Bada katharnak question tha solution dekhna pada"), then CLOSED 11:42 IST via his own-words WHY explanation (voice) — verdict: logic sahi. Verified 11/11 by local run. Merge Two Sorted Arrays Without Extra Space (GFG, Pattern 2) still pending — no attempt/result recorded today. No scores were reported in the log for today, so none are claimed here. No formal 9:45 PM report section exists in the log for Day 51; the entry's completed DSA result is what is published (same as Days 46–48).
+
+📌 HIGHLIGHT
+Striver Pattern 2 (Two Pointers) Q3 closed — after two deferrals ("hard hai", Nov 28 and Nov 30): Next Permutation (LC 31) — pivot scan from the right, swap with the just-greater element, reverse the suffix — Accepted 268/268, 0 ms, verified 11/11 locally. Honest logging held: he said himself the solution had to be seen, so the mastery gate stayed open until he explained the WHY in his own words at 11:42 IST (right-side scan for just-next, descending suffix = that part's last permutation, pivot = change point, reverse makes the suffix minimum) — and the gate closed on his explanation, with one precision added (swap with the SMALLEST greater element, which the first-from-right greater is, since the suffix is descending). Syllabus: 0 topics marked done today — no explicit markers in the log and no conservative topic match (DSA topic 2 is a timed diagnostic, not completed by a solution-seen Q3).
+
+📈 TREND
+The honesty discipline is working exactly as designed: a solution-seen solve was not counted as a self-solve, and the close came from his own explanation rather than from the accepted submission. Pattern 2 is now three problems in (LC 75, LC 15, LC 31) with two clean zero-hint self-solves and one closed-by-explanation. The open thread is the second pending question — Merge Two Sorted Arrays — which has now carried over from Nov 30.
+
+🎯 TOMORROW'S FOCUS (training Day 52 — Dec 2)
+Per the log: Merge Two Sorted Arrays Without Extra Space (GFG, Pattern 2) — still pending today. Still owed: Sort Colors + 3Sum English walkthroughs, Backend 2 async re-quiz, DBMS #2 minimality + composite PK lock-in, OS #4, intro practice-back.

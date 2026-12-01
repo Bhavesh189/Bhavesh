@@ -348,5 +348,19 @@
       "speed": null
     },
     "title": "Day 48 — 3Sum (LC 15) + CodeVita Round 1"
+  },
+  {
+    "date": "2026-12-01",
+    "dsa_pattern": "Two Pointers",
+    "dsa_problem": "Next Permutation (LC 31)",
+    "highlight": "Day 51 (DSA only, Striver Pattern 2 — Two Pointers Q3): Next Permutation (LC 31) ACCEPTED 268/268, 0 ms (Beats 100.00%), verified 11/11 locally — solution-seen at submission (his words: “Bada katharnak question tha solution dekhna pada”), then CLOSED 11:42 IST via his own-words WHY explanation (right-side scan for just-next, descending suffix = that part’s last permutation, pivot = change point, reverse makes the suffix minimum). Merge Two Sorted Arrays Without Extra Space (GFG, Pattern 2) still pending. English walkthrough pending. 0 syllabus topics marked done (DSA topic 2 is a timed diagnostic, not completed by a solution-seen Q3).",
+    "id": "day-28",
+    "scores": {
+      "concepts": null,
+      "english": null,
+      "logic": null,
+      "speed": null
+    },
+    "title": "Day 51 — Next Permutation (LC 31) closed via WHY explanation"
   }
 ]

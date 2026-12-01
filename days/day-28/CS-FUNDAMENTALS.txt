@@ -1,0 +1,17 @@
+🎯 WHY THIS MATTERS
+No CS fundamentals lesson block is recorded in the training log for today (Dec 1, 2026). Nothing is invented here — the log's Day 51 entry covers the DSA block only (LC 31 Next Permutation closed, Merge Two Sorted Arrays still pending).
+
+📖 CORE CONCEPT
+No lesson recorded today.
+
+🔬 BEYOND YOUTUBE
+No lesson recorded today.
+
+💼 INTERVIEW LENS
+No lesson recorded today.
+
+❓ QUIZ
+No quiz recorded today.
+
+🙋 DOUBTS / QUEUED
+Still owed from earlier days (per the log): DBMS #2 minimality + composite PK lock-in (Day 15 quiz 2.5/4 — nearly done, to lock in a later quick re-check, not blocking); OS #4 Process lifecycle and states (Not started). CS fundamentals track moved to Computer Networks IN-DEPTH from Oct 27 (his redirect) — no Networks lesson is recorded for today.

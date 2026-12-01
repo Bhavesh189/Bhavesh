@@ -1,0 +1,19 @@
+🧩 PROBLEM
+Next Permutation (LC 31) — Medium. Day 51 DSA problem (Striver Pattern 2 — Two Pointers, Q3), delivered ~10:40 AM IST on Dec 1, 2026 at his request, pending from Nov 28 (deferred twice — Nov 28 and Nov 30, "hard hai"). Merge Two Sorted Arrays Without Extra Space (GFG, Pattern 2) was delivered at the same time and is still pending. Diagnostic given for LC 31 (no solution): right se left pehli baar order kahan toot-ta hai, aur us jagah ke right wala hissa kis order me hai? Rule: 30 min struggle alone, hints only, solution never unprompted.
+
+🏷️ PATTERN
+Two Pointers — Striver Pattern 2 (Arrays). Next permutation = the lexicographically next arrangement: scan from the right for the first place the order breaks (the pivot), swap it with the smallest greater element to its right, then reverse the suffix so it becomes its minimum.
+
+🧠 MY APPROACH
+Code fully his: pivot scan from the right (nums[i] < nums[i+1], idx=i, break), idx==-1 → reverse all, else swap with first-from-right nums[i] > nums[idx], reverse suffix from idx+1.
+
+⏱️ RESULT
+SOLVED — screenshot 11:08 IST: LeetCode Accepted 268/268, 0 ms (Beats 100.00%), 15.68 MB (Beats 75.14%). BUT SOLUTION-SEEN (his words: "Bada katharnak question tha solution dekhna pada") — NOT a self-solve at submission time, mastery gate NOT cleared then. Verified by local run (~/workspace/interview-training/verify/lc31_bhavesh.cpp): 11/11 PASS — all 3 LC examples + single, pivot-middle, pivot-start, all-equal, long mixed [1,5,8,4,7,6,5,3,1], trailing-zeros case, two-element both orders.
+
+CLOSED 11:42 IST via his own-words WHY explanation (voice): next permutation = lexicographically next; right se scan kyunki just-next chahiye (starting se badlav bada jump dega); descending suffix = us hisse ka last/max permutation, isliye badlav usse pehle hona hai; pehla element jo next se chhota hai = pivot (wahi change point); usse bade se swap; phir suffix reverse kyunki descending suffix ko ascending karne se suffix minimum ho jata hai = next permutation. VERDICT: logic sahi — LC 31 CLOSED as understood (solution-seen originally, WHY-explanation se close hua). One precision noted to him: swap kisi bhi bade se nahi, SABSE CHHOTE bade se hota hai — right se pehla bada hi wahi hota hai kyunki suffix descending hai, isliye uska loop sahi hai.
+
+📌 NEXT PROBLEM
+Merge Two Sorted Arrays Without Extra Space (GFG, Pattern 2) — merge arr1[n] + arr2[m] in place, arr1 keeps first n smallest, arr2 the rest, both sorted. Still pending today — attempt/result to be logged. Note: LC 23 Merge k Sorted Lists was self-solved Nov 30 (Accepted 135/135, 0 ms) but that is linked lists (Hard), NOT the assigned arrays question — logged as ALREADY-DONE, never re-assign. The assigned arrays question is still pending.
+
+📚 SYLLABUS
+0 topics marked done today (conservative rule). No explicit [syllabus: ...] markers in today's log entry. DSA topic 2 (Two pointers — timed diagnostic) requires all 4 mediums solved inside 90 min + pointer-move proofs + English walkthrough — LC 31 was solution-seen (not self-solved) and Pattern 2 is only at Q3 of several, so it stays "Not started".
