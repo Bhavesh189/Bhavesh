@@ -1,0 +1,20 @@
+🧩 PROBLEM
+Trapping Rain Water (LC 42) — Medium. Day 54 DSA problem (Striver Pattern 2 — Two Pointers, LAST question), delivered 3 Dec 12:36 IST as Pattern 2's last question; attempt still pending at the start of today. Rule: 30 min struggle alone, hints only, solution never unprompted.
+
+🏷️ PATTERN
+Two Pointers — Striver Pattern 2 (Arrays). Water trapped at a position = min(highest bar to its left, highest bar to its right) − its own height; precompute both maxima and the answer is one pass.
+
+🧠 MY APPROACH
+Code fully his: prefix-max lm[] + suffix-max rm[] arrays, ans += min(lm[i], rm[i]) − nums[i].
+
+⏱️ RESULT
+SOLVED — screenshot 17:39 IST: LeetCode Accepted 326/326, 1 ms (Beats 37.36%), 27.46 MB (Beats 10.31%). SELF-SOLVED, zero hints. Verified by local run (~/workspace/interview-training/verify/lc42_bhavesh.cpp): 8/8 PASS — both LC examples + increasing, decreasing, single-valley, single, empty, small-trap.
+
+🎉 PATTERN 2 (Two Pointers) COMPLETE — 4 Dec 2026
+LC 75 ✓ (self-solved 27 Nov), LC 15 ✓ (self-solved 28 Nov), LC 31 ✓ (closed 1 Dec via own-words WHY explanation), LC 18 ✓ (self-solved 3 Dec), LC 42 ✓ (self-solved today). GFG Merge Two Sorted Arrays verification still pending (claimed done 3 Dec, code not yet sent) — logged as claimed-done, never re-assign; verify when he sends the code.
+
+📌 NEXT PROBLEM
+Next per Striver order: Pattern 3 — Divide and Conquer (Count Inversions + LC 493 Reverse Pairs).
+
+📚 SYLLABUS
+0 topics marked done today (conservative rule). No explicit [syllabus: ...] markers in today's log entry. DSA topic 2 (Two pointers — timed diagnostic) requires all 4 mediums solved inside 90 min + pointer-move proofs + English walkthrough — a single self-solve of LC 42, with no timed set, no proofs and no walkthrough logged, does not satisfy it, so it stays "Not started".

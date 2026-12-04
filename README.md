@@ -79,6 +79,7 @@ No build step. No backend. Just push to the repo — GitHub Pages serves it.
 | day-26 | 2026-11-27 | Two Pointers | not scored (no scores reported) |
 | day-27 | 2026-11-28 | Two Pointers | not scored (no scores reported) |
 | day-28 | 2026-12-01 | Two Pointers | not scored (no scores reported) |
+| day-29 | 2026-12-04 | Two Pointers | not scored (no scores reported) |
 
 *Baseline (Day 0, Oct 11, 2026): 455 LeetCode solved (176E/247M/32H) · CGPA 9.20/10 ·
 Go backend @ Obfinity · Web Dev Intern @ Squarecell · CS fundamentals from zero.*
